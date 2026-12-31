@@ -92,8 +92,8 @@ Desenvolver uma aplicação web capaz de auxiliar no gerenciamento e cálculo do
 
 ## Autores
 
-**Gabriel Caramori**
-**Raul Marques Serrano**
+**Gabriel Caramori, **
+**Raul Marques Serrano, **
 **Victor Sacramento**
 
 GitHub: [Hannover22](https://github.com/Hannover22)
