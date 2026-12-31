@@ -92,10 +92,10 @@ Desenvolver uma aplicação web capaz de auxiliar no gerenciamento e cálculo do
 
 ## Autores
 
-**Gabriel Caramori **
+**Gabriel Caramori**
 
 
-**Raul Marques Serrano **
+**Raul Marques Serrano**
 
 
 **Victor Sacramento**
